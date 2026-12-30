@@ -1,4 +1,4 @@
-import BigIntPolyfill from './BigInt.ts';
+import BigIntPolyfill from './big-int.ts';
 import JSBI from './jsbi.ts';
 
 export default typeof BigInt === 'undefined' ? JSBI : BigIntPolyfill;

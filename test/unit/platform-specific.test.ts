@@ -1,1 +1,1 @@
-import './BigInt.ts';
+import './big-int.ts';
